@@ -109,5 +109,6 @@ then：add your own interactive view in your laout.xml
 remind：
 
        your own interactive view should adapt the Identification area.
+       the Identification area automatic center in zxingview
 
 ## Give me a support, Thank you ！
