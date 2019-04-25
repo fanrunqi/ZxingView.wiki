@@ -39,6 +39,10 @@ android:screenOrientation="portrait"  // landscape
         android:layout_height="match_parent"
         />
 ```
+remind：
+
+        You can set any size and aspect ratio without distortion.
+
 **Step 3**.  add code for the results
 ```
 ZxingView zxingView = findViewById(R.id.zxingView);
@@ -76,9 +80,11 @@ The property description as follows：
 | defaultViewFinderColor | string | the Identification area element color |
 | defaultViewFinderMaskColor | string | the mask area color |
 
-remind：If the recognition area > the zxingview area 
-        or the recognition area <= zero,
-        it will set the recognition area = the zxingview area.
+remind：
+
+       If the recognition area > the zxingview area 
+       or the recognition area <= zero,
+       it will set the recognition area = the zxingview area.
 
 ##  4. Use your own Interactive View
 
@@ -100,6 +106,8 @@ The property description as follow：
 
 then：add your own interactive view in your laout.xml
 
-remind：your own interactive view should adapt the Identification area.
+remind：
+
+       your own interactive view should adapt the Identification area.
 
 ## Give me a support, Thank you ！
