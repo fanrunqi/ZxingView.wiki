@@ -67,7 +67,7 @@ zxingView.bind(this)
         />
 ```
 
-The property description is as follows：
+The property description as follows：
 
 | Attributes | Type | significance |
 | ------ | ------ | ------ |
@@ -88,6 +88,12 @@ The property description is as follows：
         app:useDefaultInteractiveView="false"
         />
 ```
+The property description as follow：
+
+| Attributes | Type | significance |
+| ------ | ------ | ------ |
+| useDefaultInteractiveView| boolean| use or not the Default Interactive View(Default is true)|
+
 then：add you own view in your laout.xml
 remind：your own interactive view should adaptation the Identification area.
 
