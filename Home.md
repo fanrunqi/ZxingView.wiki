@@ -76,6 +76,10 @@ The property description as follows：
 | defaultViewFinderColor | string | the Identification area element color |
 | defaultViewFinderMaskColor | string | the mask area color |
 
+remind：If the recognition area > the zxingview area 
+        or the recognition area <= zero,
+        it will set the recognition area = the zxingview area.
+
 ##  4. Use your own Interactive View
 
 ```
