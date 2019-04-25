@@ -13,7 +13,7 @@ Welcome to the ZxingView wiki!
 ```
 **Step 2**. Add the dependency
 ```
-dependencies {
+        dependencies {
            implementation 'com.github.fanrunqi:ZxingView:VERSION_CODE'
 	}
 ```
@@ -91,4 +91,4 @@ The property description is as follows：
 then：add you own view in your laout.xml
 remind：your own interactive view should adaptation the Identification area.
 
-## Give me a support if you use it. Thank you ！
+## Give me a support, Thank you ！
