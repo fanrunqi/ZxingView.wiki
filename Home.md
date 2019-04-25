@@ -94,7 +94,8 @@ The property description as follow：
 | ------ | ------ | ------ |
 | useDefaultInteractiveView| boolean| use or not the Default Interactive View(Default is true)|
 
-then：add you own view in your laout.xml
-remind：your own interactive view should adaptation the Identification area.
+then：add your own interactive view in your laout.xml
+
+remind：your own interactive view should adapt the Identification area.
 
 ## Give me a support, Thank you ！
