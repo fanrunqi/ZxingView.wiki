@@ -1,5 +1,5 @@
 Welcome to the ZxingView wiki!
-:+1: 
+
 
 ##  1. Getting started
 
