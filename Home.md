@@ -22,14 +22,7 @@ Click here to view the latest [VERSION_CODE](https://github.com/fanrunqi/ZxingVi
 
 ##  2. Quick use
 
-**Step 1**.  Add the following permissions in manifest 
-```
-    <uses-permission android:name="android.permission.CAMERA"/>
-    <uses-feature android:name="android.hardware.camera" />
-    <uses-feature android:name="android.hardware.camera.autofocus"/>
-```
-
-**Step 2**.  Configure your scan code Activity manifest Attributes
+**Step 1**.  Configure your scan code Activity manifest Attributes
 
 If you need to rotate, add this:
 ```
@@ -39,7 +32,7 @@ or lock screen Orientation:
 ```
 android:screenOrientation="portrait"  // landscape
 ```
-**Step 3**.  Add layout
+**Step 2**.  Add layout
 ```
   <cn.leo.produce.ZxingView
         android:id="@+id/zxingView"
@@ -51,7 +44,7 @@ remind：
 
         You can set any size and aspect ratio without distortion.
 
-**Step 4**.  add code for the results
+**Step 3**.  add code for the results
 ```
 ZxingView zxingView = findViewById(R.id.zxingView);
 zxingView.bind(this)
