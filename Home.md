@@ -63,7 +63,7 @@ zxingView.bind(this)
         android:id="@+id/zxingView"
         android:layout_width="match_parent"
         android:layout_height="match_parent"
-        // customize the Identification area Attributes
+        // customize the Identification area 
         app:recognizeRectWidthInDp="270"
         app:recognizeRectHeightInDp="270"
         // customize the default Interactive View
@@ -96,6 +96,9 @@ remind：
         android:layout_height="match_parent"
         // Do not use Default Interactive View
         app:useDefaultInteractiveView="false"
+        // customize the Identification area 
+        app:recognizeRectWidthInDp="270"
+        app:recognizeRectHeightInDp="270"
         />
 ```
 The property description as follow：
